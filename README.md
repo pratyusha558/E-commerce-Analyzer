@@ -133,3 +133,7 @@ streamlit run app.py
 ## Conclusion
 
 This project demonstrates how Python-based data analysis can uncover patterns in customer behavior, sales, and delivery performance, and how those findings can be presented through an interactive dashboard.
+
+## Deployed Link
+
+https://e-commerce-analyzer-czbjbfywkjdvqbxr52qfzz.streamlit.app/
